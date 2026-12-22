@@ -1,5 +1,5 @@
 # Awesome game engines
-The list of **98** awesome game engines, game frameworks that you might be used to implement cool
+The list of **99** awesome game engines, game frameworks that you might be used to implement cool
 and awesome games.
 If you are looking for a game engines, or you are making your own game engine, then it's place for
 you. Here you can find interesting game engines and frameworks that are not well known or promote
@@ -140,7 +140,8 @@ make a contribution.
 - [Vectarine](https://github.com/vanyle/vectarine/) - Vectarine is a cross-platform game engine focusing on ultra fast prototyping and having fun. It uses Luau for scripting and can be extended with Rust.
 - [VNovels](https://vnovels.com) - VNovels is a browser-based visual novel maker with a graph and scene editor. It includes an AI assistant that drafts scenes and can generate backgrounds, characters, music and sound, so no coding is needed.
 - [Vulkan2D](https://github.com/PaoloMazzon/Vulkan2D) - Vulkan2D is a 2D renderer using Vulkan and SDL2 primarily for C games. VK2D aims for an extremely simple API, requiring no Vulkan experience to use.
-# W (0):
+# W (1):
+- [WeedJS (Web Engine for Enhanced Dynamics)](https://github.com/brotochola/Web-Engine-for-Enhanced-Dynamics) - Open-source multithreaded 2D game engine for the browser. Physics, game logic, rendering and lighting each run in their own Web Worker and share memory; Box2D 3 and LiquidFun run on WebAssembly threads; WebGL and WebGPU.
 # X (0):
 # Y (0):
 # Z (2):
